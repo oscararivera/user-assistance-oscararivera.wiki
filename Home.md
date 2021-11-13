@@ -2,11 +2,12 @@ Welcome to the user-assistance-oscararivera wiki!
 
 # Table of Content
 
-[## Information](Information)
-## Oscar's picture 
-## Oscar's email address
+[Information](#Information)
+[My picture](My-picture)
+[My email address](##My-email-address)
 
-[## Information](Information)
+
+[Information](#Information)
 
 | Information type | Description |
  --- | ---
@@ -14,10 +15,12 @@ Welcome to the user-assistance-oscararivera wiki!
 | Task      | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-Oscar's picture 
+
+[My picture](My-picture)
 
 ![Oscar in NYC](https://github.com/oscararivera/user-assistance-oscararivera/blob/main/Oscar%20NYC.jpg)
 
-Oscar's email address
+
+[My email address](##My-email-address)
 
 [traductor.oscar@gmail.com](mailto:traductor.oscar@gmail.com)
