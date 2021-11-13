@@ -9,4 +9,4 @@ Welcome to the user-assistance-oscararivera wiki!
 
 ![Oscar in NYC](https://github.com/oscararivera/user-assistance-oscararivera/blob/main/Oscar%20NYC.jpg)
 
-[traductor.oscar@gmail.com](mail to:traductor.oscar@gmail.com)
+[traductor.oscar@gmail.com](traductor.oscar@gmail.com)
